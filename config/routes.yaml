@@ -1,0 +1,31 @@
+app_home:
+    path: /
+    controller: App\Controller\ProductController::index
+
+app_product_show:
+    path: /product/{slug}
+    controller: App\Controller\ProductController::show
+
+app_cart:
+    path: /cart
+    controller: App\Controller\CartController::index
+
+app_cart_add:
+    path: /cart/add/{id}
+    controller: App\Controller\CartController::add
+
+app_cart_increment:
+    path: /cart/increment/{id}
+    controller: App\Controller\CartController::increment
+
+app_cart_decrement:
+    path: /cart/decrement/{id}
+    controller: App\Controller\CartController::decrement
+
+app_cart_remove:
+    path: /cart/remove/{id}
+    controller: App\Controller\CartController::remove
+
+app_cart_clear:
+    path: /cart/clear
+    controller: App\Controller\CartController::clear

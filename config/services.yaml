@@ -1,0 +1,11 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: '../src/'
+        exclude: '../src/{DependencyInjection,Entity,Kernel.php}'
+
+    # Choisir SessionCart (actif) ou ApiCart (pour tester)
+    App\Cart\CartInterface: '@App\Cart\SessionCart'
